@@ -68,15 +68,14 @@
 * Dynamic Programming
 
 ## 6. Git & GitHub
-
-* Git Basics✅
-* Branches✅
-* Commits✅
-* clone fork and Pull Requests✅
-* Merge✅
-* GitHub Projects
-* Build a GitHub Portfolio
-
+* Introduction to Git & GitHub✅
+ *Essential Git commands✅
+ *Staging, commits, push & pull✅
+ *Branching, merging & Pull Requests✅
+ *Repository management & README.md✅
+ *Collaboration and code reviews
+ *GitHub features & best practices
+ *Practical project workflow
 ## 7. SQL & Databases
 
 * SQL Basics
