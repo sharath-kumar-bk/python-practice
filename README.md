@@ -32,8 +32,8 @@
 
 ## 3. Object-Oriented Programming
 
-* Classes and Objects
-* `__init__()`
+* Classes and Objects✅
+* `__init__()`✅
 * Instance Variables
 * Methods
 * Inheritance
